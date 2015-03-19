@@ -1,3 +1,4 @@
+## Allgemeines
 Das Bilderrätsel Projekt sollte am Ende eine App herausbringen, mit der man ein Rätsel lösen muss und dazu nur die entsprechenden Bilder sieht. Im nachfolgenden die Anforderungen an das Projekt-Team:
 
 * Der Benutzer wählt ein Rätselmodul aus, wie z.B. „Deutsche Sehenswürdigkeiten“
