@@ -21,17 +21,3 @@ der Benutzer bekommt eine Statistik zu dieser Runde präsentiert.
 Lernen nicht mehr angezeigt. Bei einer falschen Antwort wird der Zähler zurückgesetzt.
 * Weitere Module können von einem Server importiert werden.
 
-## Dateien
-`//TODO`
-
-## Templates
-`//TODO`
-
-## Controller
-`//TODO`
-
-## Services
-`//TODO`
-
-## Models
-`//TODO`
