@@ -18,8 +18,20 @@ der Benutzer bekommt eine Statistik zu dieser Runde präsentiert.
 **Kann Kriterien**
 
 * Wurde ein Bildrätsel sechsmal hintereinander richtig beantwortet, dann wird es beim
-Lernen nicht mehr angezeigt. Bei einer falschen Antwort wird der Zähler zurückge-
-setzt.
+Lernen nicht mehr angezeigt. Bei einer falschen Antwort wird der Zähler zurückgesetzt.
 * Weitere Module können von einem Server importiert werden.
 
 ## Dateien
+`//TODO`
+
+## Templates
+`//TODO`
+
+## Controller
+`//TODO`
+
+## Services
+`//TODO`
+
+## Models
+`//TODO`
