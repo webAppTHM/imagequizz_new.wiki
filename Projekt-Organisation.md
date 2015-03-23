@@ -18,9 +18,9 @@
 ## Dateien
 
 ### Templates
-* **DeleteQuestionStatsModal.html:**Modal für die SettingsView um alle oder einzelne gelernte Karten zurückzusetzen.
-* **ImportModulesModal.html:**
-* **ModuleListView.html:**
+* **DeleteQuestionStatsModal.html:** Modal für die SettingsView um alle oder einzelne gelernte Karten zurückzusetzen.
+* **ImportModulesModal.html:** Modal für die SettingsView um neue Module vom Server zu importieren.
+* **ModuleListView.html:** Dies ist die Hauptansicht der App. Man kann die Importierten Module sehen und von dieser Ansicht kommt man in die einzelnen QuizViews.
 * **QuestionListView.html:**
 * **QuestionView.html:**
 * **SettingView.html:**
