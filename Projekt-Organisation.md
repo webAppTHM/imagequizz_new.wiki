@@ -18,7 +18,7 @@
 ## Dateien
 
 ### Templates
-* **DeleteQuestionStatsModal.html:**
+* **DeleteQuestionStatsModal.html:**Modal für die SettingsView um alle oder einzelne gelernte Karten zurückzusetzen.
 * **ImportModulesModal.html:**
 * **ModuleListView.html:**
 * **QuestionListView.html:**
